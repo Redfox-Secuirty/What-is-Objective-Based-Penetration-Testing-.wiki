@@ -48,7 +48,7 @@ Traditional pen testing techniques present many difficulties that render them le
 
 > * **Limited Resources:** Traditional pen testing techniques often require more resources than objective-based pen testing techniques, making them less cost-effective. 
 
-Objective-Based Penetration Testing Process 
+### **Objective-Based Penetration Testing Process** 
 
 Objective-based pen testing entails the following steps –
  
