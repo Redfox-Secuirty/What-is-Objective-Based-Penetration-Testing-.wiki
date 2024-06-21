@@ -2,7 +2,7 @@ In today’s digital landscape, where cyber threats loom large, organizations in
 
 [Penetration Testing](https://redfoxsec.com/blog/benefits-penetration-testing/) (pen testing) scrutinizes computer systems, networks, or applications for vulnerabilities that an attacker could exploit. Pen testing simulates attacks to expose weaknesses in defenses against attacks, aiming to find potential weaknesses before attackers exploit them. It is an integral component of comprehensive cybersecurity strategies, helping organizations detect vulnerabilities before real attackers do. 
 
-# **Objectives of Penetrating Testing** 
+## **Objectives of Penetrating Testing**
 
 The objectives of penetration testing include:
 
